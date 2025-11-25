@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Hub - Criar Post</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+    <div class="container">
+        <app-header></app-header>
+        <app-menu></app-menu>
+
+        <main>
+            <article>
+                <h2>📝 Criar um Post</h2>
+                <p>Preencha o formulário abaixo para enviar um novo post para a API.</p>
+            </article>
+
+            <article class="card">
+                <h3>📝 Formulário de Criação</h3>
+                <form id="postForm" novalidate>
+                    <div>
+                        <label for="postTitle">
+                            <strong>Título do Post *</strong>
+                            <small>Mínimo de 3 caracteres</small>
+                        </label>
+                        <input 
+                            type="text" 
+                            id="postTitle" 
+                            name="postTitle" 
+                            placeholder="Digite o título do seu post..."
+                            required
+                            minlength="3"
+                            autocomplete="off"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="postBody">
+                            <strong>Conteúdo do Post *</strong>
+                            <small>Mínimo de 10 caracteres</small>
+                        </label>
+                        <textarea 
+                            id="postBody" 
+                            name="postBody" 
+                            placeholder="Digite o conteúdo do seu post aqui..."
+                            required
+                            minlength="10"
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" aria-busy="false">
+                        <span>🚀 Enviar Post</span>
+                    </button>
+                </form>
+            </article>
+
+            <article class="card" style="background-color: #ecf0f1; border-left: 4px solid #3498db;">
+                <h3>ℹ️ Como Funciona?</h3>
+                <p><strong>Passo 1:</strong> Preencha o título e conteúdo do seu post acima.</p>
+                <p><strong>Passo 2:</strong> Clique no botão "Enviar Post".</p>
+                <p><strong>Passo 3:</strong> O formulário envia os dados para a API JSONPlaceholder usando o método HTTP POST.</p>
+                <p><strong>Passo 4:</strong> A API retorna os dados com um ID único.</p>
+                <p><strong>Nota:</strong> Estes dados não são armazenados permanentemente. Esta é uma API de teste para fins educacionais.</p>
+            </article>
+
+            <div id="responseContainer"></div>
+        </main>
+
+        <app-footer></app-footer>
+    </div>
+
+    <script type="module" src="js/components.js"></script>
+    <script type="module" src="js/page-posts.js"></script>
+</body>
+</html>

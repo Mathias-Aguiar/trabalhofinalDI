@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Hub - Explorar APIs</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+    <div class="container">
+        <app-header></app-header>
+        <app-menu></app-menu>
+
+        <main>
+            <article>
+                <h2>🔍 Explorar APIs com Promise.all</h2>
+                <p>Esta página demonstra como carregar dados de múltiplas APIs simultaneamente usando JavaScript.</p>
+            </article>
+
+            <div>
+                <button id="loadApisButton" type="button">
+                    🔄 Recarregar Dados
+                </button>
+            </div>
+
+            <article class="card" style="background-color: #ecf0f1; border-left: 4px solid #3498db;">
+                <h3>ℹ️ Técnica: Promise.all</h3>
+                <p>Promise.all permite executar múltiplas requisições assíncronas <strong>em paralelo</strong>, 
+                   em vez de uma por uma. Isso torna a aplicação mais rápida e responsiva.</p>
+                <p><strong>APIs utilizadas nesta página:</strong></p>
+                <ul>
+                    <li>🌟 Star Wars API (Personagem)</li>
+                    <li>🎬 Star Wars API (Filme)</li>
+                    <li>👥 Random User API</li>
+                </ul>
+                <p><strong>Total de APIs diferentes no projeto:</strong> 4 (JSONPlaceholder, Star Wars, Random User, BrasilAPI)</p>
+            </article>
+
+            <div id="apisContainer"></div>
+        </main>
+
+        <app-footer></app-footer>
+    </div>
+
+    <script type="module" src="js/components.js"></script>
+    <script type="module" src="js/page-apis.js"></script>
+</body>
+</html>
